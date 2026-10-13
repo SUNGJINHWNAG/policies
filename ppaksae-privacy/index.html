@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>빡새(Ppaksae) 개인정보처리방침 · Privacy Policy</title>
+<style>
+  /* 빡새 앱의 Grid Cyan 밝은 팔레트(grid-cyan/web/tokens.css [data-theme="light"] 값). */
+  :root { --bg:#f3fbfe; --surface:#ffffff; --ink:#003b5e; --muted:#0b6a8e; --line:#9ee1f9; --accent:#0298d3; --accent-ink:#0b6a8e; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Hiragino Kaku Gothic ProN",system-ui,sans-serif;
+    line-height:1.75; -webkit-text-size-adjust:100%; }
+  main { max-width:720px; margin:0 auto; padding:28px 16px 80px; }
+  nav.langbar { display:flex; gap:8px; margin-bottom:24px; flex-wrap:wrap; }
+  nav.langbar button { font:inherit; cursor:pointer; border:1px solid var(--line); background:var(--surface); color:var(--muted);
+    padding:7px 14px; border-radius:4px; min-height:40px; }
+  nav.langbar button[aria-pressed="true"] { background:var(--accent); color:#021e30; border-color:var(--accent); }
+  nav.langbar button:focus-visible { outline:2px solid var(--accent-ink); outline-offset:2px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:20px; margin-bottom:28px; }
+  h1 { font-size:1.55rem; margin:0 0 8px; line-height:1.35; }
+  .effective { color:var(--muted); font-size:0.92rem; margin:0; }
+  .intro { margin:0 0 8px; }
+  h2 { font-size:1.1rem; margin:34px 0 10px; padding-top:6px; }
+  h2 .num { color:var(--accent-ink); margin-right:8px; }
+  p { margin:0 0 12px; }
+  ul { margin:0 0 12px; padding-left:20px; }
+  li { margin:6px 0; }
+  a { color:var(--accent-ink); }
+  table { width:100%; border-collapse:collapse; margin:0 0 12px; background:var(--surface); font-size:0.95rem; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  td:first-child { white-space:nowrap; font-weight:600; }
+  @media (max-width: 480px) { td:first-child { white-space:normal; width:34%; } }
+  /* 한국어는 낱말(띄어쓰기) 단위로 줄을 바꾼다. 아주 긴 낱말만 중간에서 끊는다. */
+  section[lang="ko"] { word-break:keep-all; overflow-wrap:anywhere; }
+  footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:0.85rem; }
+</style>
+</head>
+<body>
+<main>
+<nav class="langbar" aria-label="language">
+<button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+<button type="button" data-lang="en" aria-pressed="false">English</button>
+<button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+</nav>
+<section class="pp" lang="ko" data-lang="ko">
+<header><h1>빡새(Ppaksae) 개인정보처리방침</h1><p class="effective">시행일: 2026.10.14</p></header>
+<p class="intro">빡새(이하 "앱")는 황성진(Hwang Sung Jin, 이하 "개발자")이 만든 어학용 오디오 플레이어예요. 이 방침은 앱이 어떤 정보를 다루고 어떻게 보관하는지 설명해요.</p>
+<h2><span class="num">1.</span>요약</h2>
+<ul>
+<li>앱은 개인정보를 수집하지 않아요. 앱이 다루는 정보는 모두 사용자의 기기 안에만 있고, 개발자나 다른 누구에게도 보내지 않아요.</li>
+<li>앱에는 인터넷 접속 권한이 없어요.</li>
+<li>광고, 이용 분석 도구, 오류 보고 도구, 로그인, 결제가 없어요.</li>
+</ul>
+<h2><span class="num">2.</span>앱이 읽는 파일</h2>
+<ul>
+<li>앱은 사용자가 시스템 폴더 선택 화면에서 직접 고른 폴더만 읽어요. 그 안의 오디오 파일과 자막 파일(LRC, SRT, SMI, VTT, TXT)이 대상이에요.</li>
+<li>고르지 않은 폴더, 다른 앱의 파일, 통화 녹음 같은 파일은 볼 수 없어요.</li>
+<li>파일은 재생과 문장 나누기(소리 크기 분석)에만 써요. 앱은 파일을 고치거나 지우지 않아요.</li>
+<li>분석은 모두 기기 안에서 해요.</li>
+<li>자동 자막을 만들면 고른 곡의 소리를 기기에 들어 있는 음성 인식 기능에 넘겨 문장마다 자막을 만들어요. 인터넷 없이 기기 안에서 처리하는 인식 기능만 써요.</li>
+<li>교재 표지 사진을 넣으면 시스템 사진 선택 화면에서 고른 사진 한 장이나, 기기의 카메라 앱으로 찍은 사진 한 장만 읽어요. 다른 사진은 볼 수 없어요.</li>
+<li>표지 사진을 넣지 않은 교재는 연결한 폴더 안의 표지 그림 파일(cover, folder 같은 이름)이나 곡에 들어 있는 앨범 그림을 표지로 보여 줘요.</li>
+<li>교재 화면의 ⋮ 메뉴에서 폴더 연결을 해제하면 그 폴더에 더는 접근하지 않아요.</li>
+</ul>
+<h2><span class="num">3.</span>앱이 기기에 저장하는 정보와 보관 기간</h2>
+<p>앱은 학습을 이어 가기 위해 아래 정보를 기기의 앱 전용 저장 공간에 저장해요.</p>
+<ul>
+<li>곡별로 마지막에 듣던 위치</li>
+<li>문장 구간(자동으로 나눈 구간과 직접 고친 구간)과 자동으로 만든 자막</li>
+<li>따라 말하기로 녹음한 내 목소리(문장마다 가장 최근 녹음 하나)</li>
+<li>이름을 붙여 저장한 북마크</li>
+<li>교재 표지로 넣은 사진(작게 줄인 사본. 원본 사진은 그대로 있어요)과, 폴더 안 그림·앨범 그림으로 만든 표지</li>
+<li>연결한 폴더 목록</li>
+<li>설정(재생 속도, 반복 횟수, 쉬는 시간 등)</li>
+<li>빠른 표시를 위한 곡 정보(길이 등)와 파형 캐시</li>
+</ul>
+<p>이 정보는 앱 전용 저장 공간에 있어 다른 앱은 볼 수 없어요. 사용자가 지우거나 앱을 삭제할 때까지 보관해요.</p>
+<p>지우는 방법은 다섯 가지예요.</p>
+<ul>
+<li>북마크는 앱에서 지울 수 있어요.</li>
+<li>따라 말하기 녹음은 앱 설정의 '녹음 모두 지우기'로 지울 수 있어요.</li>
+<li>표지 사진은 교재 화면의 '표지 사진 지우기'로 지울 수 있어요. 폴더 연결을 해제해도 넣은 표지 사진은 남아 있어서, 같은 폴더를 다시 연결하면 그대로 보여요. 다시 연결하지 않을 폴더의 표지 사진은 연결을 해제하기 전에 지우거나, 아래 '데이터 삭제'로 지울 수 있어요.</li>
+<li>모든 정보는 기기 설정 &gt; 애플리케이션 &gt; 빡새 &gt; 저장공간 &gt; 데이터 삭제로 지울 수 있어요. 메뉴 이름은 기기마다 조금 달라요.</li>
+<li>앱을 삭제하면 이 정보도 함께 지워져요.</li>
+</ul>
+<p>사용자가 가진 오디오·자막 파일은 사용자의 파일이라 앱을 삭제해도 그대로 남아요.</p>
+<h2><span class="num">4.</span>권한</h2>
+<table><thead><tr><th>권한</th><th>쓰는 이유</th></tr></thead><tbody>
+<tr><td>알림</td><td>재생 중 알림과 잠금화면에서 재생·정지하고 문장을 옮길 수 있게 해요.</td></tr>
+<tr><td>포그라운드 서비스(미디어 재생)</td><td>화면을 끄거나 다른 앱을 써도 재생이 이어지게 해요.</td></tr>
+<tr><td>절전 방지</td><td>재생 중 기기가 잠들어 소리가 끊기지 않게 해요.</td></tr>
+<tr><td>마이크</td><td>따라 말하기를 켤 때만 요청해요. 앱 화면이 켜져 있는 동안 반복의 쉬는 시간에만 녹음하고, 녹음은 기기 안에만 저장해요. 자동 자막을 만드는 동안에는 기기의 음성 인식 기능이 이 권한을 확인할 수 있지만, 이때 마이크로 녹음하지는 않아요.</td></tr>
+</tbody></table>
+<ul>
+<li>폴더 연결은 권한이 아니에요. 사용자가 고른 폴더에만 접근하는 Android 기능이에요. 앱은 저장공간 전체를 읽는 권한을 요청하지 않아요.</li>
+<li>앱은 인터넷, 위치, 연락처, 카메라 권한을 쓰지 않아요.</li>
+<li>표지 사진을 고를 때는 Android 사진 선택 화면을 써서, 사진 보관함 전체를 읽는 권한이 필요 없어요. 표지 사진을 찍을 때는 기기의 카메라 앱이 찍은 사진을 앱에 넘겨 줘요.</li>
+</ul>
+<h2><span class="num">5.</span>백업과 기기 이전</h2>
+<ul>
+<li>앱은 Google 드라이브 자동 백업을 쓰지 않아요.</li>
+<li>일부 기기에는 새 휴대전화로 데이터를 옮기는 기능이 있어요. 이 기능을 쓰면 앱 정보가 사용자의 새 기기로 복사될 수 있어요.</li>
+<li>이때도 정보가 개발자에게 전달되지는 않아요.</li>
+</ul>
+<h2><span class="num">6.</span>제3자 제공과 외부 전송</h2>
+<ul>
+<li>앱은 어떤 정보도 개발자나 제3자에게 보내거나 제공하지 않아요.</li>
+<li>앱의 글꼴은 기기에 설치된 Google Play 서비스가 내려받아 제공할 수 있어요. 이 과정은 Google Play 서비스가 처리하고, 앱이 사용자 정보를 보내지는 않아요.</li>
+<li>앱 설치·업데이트와 같이 Google Play가 직접 처리하는 정보는 Google 개인정보처리방침을 따라요.</li>
+</ul>
+<h2><span class="num">7.</span>아동</h2>
+<p>앱은 누구의 개인정보도 수집하지 않아요. 그러므로 만 14세 미만 아동의 개인정보도 수집하지 않아요.</p>
+<h2><span class="num">8.</span>안전성</h2>
+<ul>
+<li>정보가 기기 밖으로 나가지 않아요.</li>
+<li>정보는 Android가 앱마다 따로 두는 저장 공간에 있어 다른 앱이 접근할 수 없어요.</li>
+</ul>
+<h2><span class="num">9.</span>문의</h2>
+<ul>
+<li>개발자이자 개인정보 보호책임자: 황성진(Hwang Sung Jin)</li>
+<li>이메일: <a href="mailto:vinhasvelhas@gmail.com">vinhasvelhas@gmail.com</a></li>
+</ul>
+<p>메일로 문의하시면 보내 주신 메일 주소와 내용은 답변에만 써요. 다른 곳에 제공하지 않아요. 지워 달라고 하시면 지워요.</p>
+<h2><span class="num">10.</span>방침의 변경</h2>
+<ul>
+<li>방침이 바뀌면 이 페이지에 게시하고 시행일을 고쳐요.</li>
+<li>정보를 다루는 방식이 바뀌면 그 기능을 담은 앱 업데이트보다 먼저 이 방침을 고쳐요. 예를 들어 기기 밖으로 정보를 보내는 기능이 생기는 경우예요.</li>
+</ul>
+<footer>© 2026 빡새(Ppaksae)</footer>
+</section>
+<section class="pp" lang="en" data-lang="en" hidden>
+<header><h1>Ppaksae Privacy Policy</h1><p class="effective">Effective date: October 14, 2026</p></header>
+<p class="intro">Ppaksae (the "app") is an audio player for language learning made by Hwang Sung Jin (the "developer"). This policy explains what information the app handles and how it is stored.</p>
+<h2><span class="num">1.</span>Summary</h2>
+<ul>
+<li>The app does not collect personal information. Everything the app handles stays on your device and is never sent to the developer or anyone else.</li>
+<li>The app does not have permission to access the internet.</li>
+<li>There are no ads, analytics, crash reporting tools, sign-in or payments.</li>
+</ul>
+<h2><span class="num">2.</span>Files the app reads</h2>
+<ul>
+<li>The app reads only the folders you choose in the system folder picker. It reads the audio files and subtitle files (LRC, SRT, SMI, VTT, TXT) in those folders.</li>
+<li>It cannot see folders you did not choose, files of other apps, or files such as call recordings.</li>
+<li>Files are used only for playback and for splitting audio into sentences by analyzing loudness. The app does not modify or delete your files.</li>
+<li>All analysis happens on your device.</li>
+<li>When you make auto subtitles, the app passes the sound of the chosen track to the speech recognition built into your device to create subtitles for each sentence. It uses only recognition that runs on the device without the internet.</li>
+<li>When you add a cover photo to a book, the app reads only the one photo you choose in the system photo picker, or the one photo you take with your device's camera app. It cannot see your other photos.</li>
+<li>For a book without a cover photo, the app shows a cover image file in the connected folder (named, for example, cover or folder) or the album art inside a track.</li>
+<li>If you disconnect a folder from the ⋮ menu on its book screen, the app no longer accesses it.</li>
+</ul>
+<h2><span class="num">3.</span>Information stored on your device and how long it is kept</h2>
+<p>To let you continue studying, the app stores the following in its private app storage:</p>
+<ul>
+<li>The last playback position for each track</li>
+<li>Sentence segments (automatically detected and edited by you) and auto subtitles made by the app</li>
+<li>Your voice recorded with shadowing (only the most recent recording for each sentence)</li>
+<li>Bookmarks you name and save</li>
+<li>Photos you add as book covers (a small copy; your original photo is left as it is) and covers made from images in your folders or album art</li>
+<li>The list of connected folders</li>
+<li>Settings such as playback speed, repeat count and pause length</li>
+<li>Track details (such as duration) and waveform cache for faster display</li>
+</ul>
+<p>Other apps cannot read this storage. The information is kept until you delete it or uninstall the app.</p>
+<p>You can remove it in five ways:</p>
+<ul>
+<li>Delete bookmarks in the app.</li>
+<li>Delete shadowing recordings with "Delete all recordings" in the app settings.</li>
+<li>Delete a cover photo with "Remove cover photo" on the book screen. A cover photo you added stays even if you disconnect its folder, so it shows again when you reconnect the same folder. For a folder you won't reconnect, remove the cover photo before disconnecting, or use Clear data below.</li>
+<li>Delete all of it in Settings &gt; Apps &gt; Ppaksae &gt; Storage &gt; Clear data. Menu names vary by device.</li>
+<li>Uninstall the app, which also deletes it.</li>
+</ul>
+<p>Your own audio and subtitle files stay on your device after the app is uninstalled.</p>
+<h2><span class="num">4.</span>Permissions</h2>
+<table><thead><tr><th>Permission</th><th>Why it is used</th></tr></thead><tbody>
+<tr><td>Notifications</td><td>Lets you play, pause and move between sentences from the notification and lock screen.</td></tr>
+<tr><td>Foreground service (media playback)</td><td>Keeps playback going when the screen is off or you use another app.</td></tr>
+<tr><td>Prevent device from sleeping</td><td>Keeps the sound from cutting out while playing.</td></tr>
+<tr><td>Microphone</td><td>Requested only when you turn on shadowing. The app records only during the pause between repeats while its screen is on, and keeps recordings on your device. While auto subtitles are being made, your device's speech recognition may check this permission, but nothing is recorded from the microphone.</td></tr>
+</tbody></table>
+<ul>
+<li>Connecting a folder is not a permission. It is an Android feature that gives access only to the folder you choose. The app does not request access to all of your storage.</li>
+<li>The app does not use internet, location, contacts or camera permissions.</li>
+<li>To choose a cover photo, the app uses the Android photo picker, so it does not need access to all of your photos. To take a cover photo, your device's camera app takes the picture and hands it to the app.</li>
+</ul>
+<h2><span class="num">5.</span>Backup and device transfer</h2>
+<ul>
+<li>The app does not use Google Drive auto backup.</li>
+<li>Some devices have a feature that moves data to a new phone. If you use it, the app's information may be copied to your new device.</li>
+<li>Even then, nothing is sent to the developer.</li>
+</ul>
+<h2><span class="num">6.</span>Sharing and transfers</h2>
+<ul>
+<li>The app does not send or share any information with the developer or third parties.</li>
+<li>The app's fonts may be downloaded and provided by Google Play services on your device. Google Play services handles this, and the app does not send any of your information.</li>
+<li>Information that Google Play handles directly, such as app installation and updates, is covered by Google's privacy policy.</li>
+</ul>
+<h2><span class="num">7.</span>Children</h2>
+<p>The app does not collect personal information from anyone, including children.</p>
+<h2><span class="num">8.</span>Security</h2>
+<ul>
+<li>Information does not leave your device.</li>
+<li>It is kept in storage that Android reserves for each app, so other apps cannot access it.</li>
+</ul>
+<h2><span class="num">9.</span>Contact</h2>
+<ul>
+<li>Developer and privacy contact: Hwang Sung Jin</li>
+<li>Email: <a href="mailto:vinhasvelhas@gmail.com">vinhasvelhas@gmail.com</a></li>
+</ul>
+<p>If you contact us by email, your email address and message are used only to reply. They are not shared with anyone else. If you ask us to delete them, we will.</p>
+<h2><span class="num">10.</span>Changes to this policy</h2>
+<ul>
+<li>If this policy changes, the updated version will be posted on this page with a new effective date.</li>
+<li>If the way the app handles information changes, this policy will be updated before the app update that includes the change. An example is a feature that sends information off the device.</li>
+</ul>
+<footer>© 2026 Ppaksae</footer>
+</section>
+<section class="pp" lang="ja" data-lang="ja" hidden>
+<header><h1>Ppaksae（빡새）プライバシーポリシー</h1><p class="effective">施行日: 2026.10.14</p></header>
+<p class="intro">Ppaksae（以下「本アプリ」）は、Hwang Sung Jin（以下「開発者」）が提供する語学学習用のオーディオプレーヤーです。本ポリシーでは、本アプリが扱う情報と保管方法について説明します。</p>
+<h2><span class="num">1.</span>概要</h2>
+<ul>
+<li>本アプリは個人情報を収集しません。本アプリが扱う情報はすべてお使いの端末内にのみ保存され、開発者や第三者に送信されることはありません。</li>
+<li>本アプリにはインターネットへのアクセス権限がありません。</li>
+<li>広告、利用分析ツール、クラッシュレポートツール、ログイン、決済はありません。</li>
+</ul>
+<h2><span class="num">2.</span>本アプリが読み込むファイル</h2>
+<ul>
+<li>本アプリは、ユーザーがシステムのフォルダ選択画面で選んだフォルダのみを読み込みます。対象はその中の音声ファイルと字幕ファイル（LRC、SRT、SMI、VTT、TXT）です。</li>
+<li>選ばれていないフォルダ、他のアプリのファイル、通話録音などのファイルは参照できません。</li>
+<li>ファイルは再生と、音量の分析による文単位の分割にのみ使用します。本アプリがファイルを変更・削除することはありません。</li>
+<li>分析はすべて端末内で行います。</li>
+<li>自動字幕を作成すると、選んだ曲の音声を端末に内蔵された音声認識機能に渡して文ごとに字幕を作成します。インターネットを使わず端末内で処理する認識機能のみを使用します。</li>
+<li>教材の表紙に写真を設定すると、システムの写真選択画面で選んだ写真1枚、または端末のカメラアプリで撮った写真1枚のみを読み込みます。その他の写真は参照できません。</li>
+<li>表紙の写真を設定していない教材には、接続したフォルダ内の表紙画像ファイル（cover、folder などの名前）や、曲に含まれるアルバムアートを表紙として表示します。</li>
+<li>教材画面の ⋮ メニューでフォルダの接続を解除すると、そのフォルダにはアクセスしなくなります。</li>
+</ul>
+<h2><span class="num">3.</span>端末に保存する情報と保存期間</h2>
+<p>学習を続けられるよう、本アプリは次の情報をアプリ専用の保存領域に保存します。</p>
+<ul>
+<li>曲ごとの最後の再生位置</li>
+<li>文の区間（自動で分割した区間と、ユーザーが編集した区間）と、自動で作成した字幕</li>
+<li>シャドーイングで録音したユーザーの声（文ごとに最新の録音1件のみ）</li>
+<li>名前を付けて保存したブックマーク</li>
+<li>教材の表紙に設定した写真（縮小したコピー。元の写真はそのまま残ります）と、フォルダ内の画像やアルバムアートから作った表紙</li>
+<li>接続したフォルダの一覧</li>
+<li>設定（再生速度、繰り返し回数、間隔の長さなど）</li>
+<li>表示を速くするための曲情報（長さなど）と波形のキャッシュ</li>
+</ul>
+<p>他のアプリはこの領域を参照できません。情報は、ユーザーが削除するか本アプリをアンインストールするまで保存されます。</p>
+<p>削除する方法は五つです。</p>
+<ul>
+<li>ブックマークはアプリ内で削除できます。</li>
+<li>シャドーイングの録音は、アプリの設定の「録音をすべて削除」で削除できます。</li>
+<li>表紙の写真は、教材画面の「表紙の写真を削除」で削除できます。フォルダの接続を解除しても設定した表紙の写真は残り、同じフォルダを再び接続するとそのまま表示されます。再び接続しないフォルダの表紙の写真は、接続を解除する前に削除するか、下記の「データを消去」で削除できます。</li>
+<li>すべての情報は、端末の設定 &gt; アプリ &gt; Ppaksae &gt; ストレージ &gt; データを消去 で削除できます。メニュー名は端末によって異なります。</li>
+<li>本アプリをアンインストールすると、これらの情報も削除されます。</li>
+</ul>
+<p>ユーザーご自身の音声・字幕ファイルは、アンインストール後も端末に残ります。</p>
+<h2><span class="num">4.</span>権限</h2>
+<table><thead><tr><th>権限</th><th>使用目的</th></tr></thead><tbody>
+<tr><td>通知</td><td>通知とロック画面から再生・一時停止や文の移動ができるようにします。</td></tr>
+<tr><td>フォアグラウンドサービス（メディア再生）</td><td>画面を消したり他のアプリを使ったりしても再生を続けます。</td></tr>
+<tr><td>スリープの防止</td><td>再生中に端末がスリープして音が途切れないようにします。</td></tr>
+<tr><td>マイク</td><td>シャドーイングをオンにするときのみ求めます。アプリの画面が表示されている間、繰り返しの間隔にのみ録音し、録音は端末内にのみ保存します。自動字幕の作成中は端末の音声認識機能がこの権限を確認することがありますが、マイクで録音することはありません。</td></tr>
+</tbody></table>
+<ul>
+<li>フォルダの接続は権限ではありません。ユーザーが選んだフォルダにのみアクセスできる Android の機能です。本アプリはストレージ全体へのアクセス権限を求めません。</li>
+<li>本アプリは、インターネット、位置情報、連絡先、カメラの権限を使用しません。</li>
+<li>表紙の写真を選ぶときは Android の写真選択画面を使うため、写真全体へのアクセス権限は必要ありません。表紙の写真を撮るときは、端末のカメラアプリが撮った写真を本アプリに渡します。</li>
+</ul>
+<h2><span class="num">5.</span>バックアップと端末間の移行</h2>
+<ul>
+<li>本アプリは Google ドライブの自動バックアップを使用しません。</li>
+<li>一部の端末には、新しいスマートフォンへデータを移す機能があります。この機能を使うと、本アプリの情報が新しい端末にコピーされることがあります。</li>
+<li>その場合も、情報が開発者に送られることはありません。</li>
+</ul>
+<h2><span class="num">6.</span>第三者提供と外部送信</h2>
+<ul>
+<li>本アプリは、いかなる情報も開発者や第三者に送信・提供しません。</li>
+<li>本アプリのフォントは、端末の Google Play 開発者サービスがダウンロードして提供する場合があります。この処理は Google Play 開発者サービスが行い、本アプリがユーザーの情報を送信することはありません。</li>
+<li>アプリのインストールや更新など、Google Play が直接扱う情報には Google のプライバシーポリシーが適用されます。</li>
+</ul>
+<h2><span class="num">7.</span>お子様の情報</h2>
+<p>本アプリはどなたの個人情報も収集しないため、お子様の個人情報も収集しません。</p>
+<h2><span class="num">8.</span>安全管理</h2>
+<ul>
+<li>情報は端末の外に出ません。</li>
+<li>情報は Android がアプリごとに分けて管理する保存領域にあるため、他のアプリからはアクセスできません。</li>
+</ul>
+<h2><span class="num">9.</span>お問い合わせ</h2>
+<ul>
+<li>開発者・個人情報に関する窓口: Hwang Sung Jin</li>
+<li>メール: <a href="mailto:vinhasvelhas@gmail.com">vinhasvelhas@gmail.com</a></li>
+</ul>
+<p>メールでお問い合わせいただいた場合、メールアドレスと内容は返信のためにのみ使用し、他に提供することはありません。削除をご希望の場合は削除します。</p>
+<h2><span class="num">10.</span>本ポリシーの変更</h2>
+<ul>
+<li>本ポリシーを変更する場合は、このページに掲載し施行日を更新します。</li>
+<li>情報の扱い方が変わる場合は、その機能を含むアプリの更新より前に本ポリシーを改定します。たとえば、端末の外へ情報を送る機能を追加する場合です。</li>
+</ul>
+<footer>© 2026 Ppaksae</footer>
+</section>
+</main>
+<script>
+  var btns=document.querySelectorAll('nav.langbar button');
+  function show(l){document.querySelectorAll('section.pp').forEach(function(s){s.hidden=(s.dataset.lang!==l);});
+    btns.forEach(function(b){b.setAttribute('aria-pressed', b.dataset.lang===l ? 'true':'false');});
+    document.documentElement.lang=l;}
+  btns.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.lang);});});
+  var sys=(navigator.language||'ko').slice(0,2); show(['ko','en','ja'].indexOf(sys)>=0?sys:'ko');
+</script>
+</body>
+</html>
